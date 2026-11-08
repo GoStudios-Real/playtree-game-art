@@ -13,3 +13,11 @@ PlayTree cover thumbnails and app icons, including the Forest Runner cover and i
 - PlayTree: https://github.com/GoStudios-Real/PlayTree
 
 © GoStudios. See repository license for details.
+
+
+---
+
+## OpenCode
+
+This repository is maintained with [OpenCode](https://opencode.ai).
+Hub: https://gostudios-real.github.io/
